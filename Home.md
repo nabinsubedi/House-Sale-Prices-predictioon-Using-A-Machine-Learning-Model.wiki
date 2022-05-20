@@ -1,0 +1,1 @@
+This project uses the Austin Housing Price Dataset from Kaggle.com to develop many models that anticipate house prices in Austin, as well as make area suggestions for house purchase based on user resemblance to the created fictitious dataset of Austin home owners.
